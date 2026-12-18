@@ -1,4 +1,4 @@
-name: Build Device info APK
+name: Build Device info APK  
 
 on:
   push:
