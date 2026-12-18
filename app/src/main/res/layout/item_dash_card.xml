@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rp_card"
+    android:clickable="true"
+    android:elevation="5dp"
+    android:focusable="true"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <FrameLayout
+        android:layout_width="86dp"
+        android:layout_height="86dp">
+
+        <android.device.info.app.views.RingProgressView
+            android:id="@+id/dashRing"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ringWidth="5dp" />
+
+        <ImageView
+            android:id="@+id/dashIcon"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_gravity="center" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/dashTitle"
+        style="@style/Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/dashSub"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1dp"
+        android:singleLine="true"
+        android:textColor="@color/muted"
+        android:textSize="12.5sp" />
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="AuroraView">
+        <attr name="palette" format="enum">
+            <enum name="purple" value="0" />
+            <enum name="green" value="1" />
+            <enum name="sunset" value="2" />
+            <enum name="ocean" value="3" />
+        </attr>
+        <attr name="cornerRadius" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="RingProgressView">
+        <attr name="ringWidth" format="dimension" />
+        <attr name="ringColorStart" format="color" />
+        <attr name="ringColorEnd" format="color" />
+        <attr name="ringTrack" format="color" />
+    </declare-styleable>
+    <declare-styleable name="ShineFrameLayout">
+        <attr name="shineAlpha" format="integer" />
+    </declare-styleable>
+</resources>
